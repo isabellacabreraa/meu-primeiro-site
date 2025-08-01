@@ -10,10 +10,16 @@ body{
 
 h1, p {
     text-align: center;
+    margin: 10px;
 }
 
 header {
-background-color: rgb(141, 19, 3);
+background-color: rgb(114, 16, 3);
 color: white;
 padding: 70px;
+}
+
+main {
+    height: 600px;
+    background-color: rgba(218, 218, 199, 0.938);
 }
