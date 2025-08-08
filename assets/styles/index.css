@@ -14,7 +14,7 @@ body{
 }
 
 header {
-background-color: rgb(109, 15, 3);
+background-color: rgb(107, 3, 3);
 color: white;
 padding: 70px;
 text-align: center;0
@@ -22,7 +22,7 @@ text-align: center;0
 
 main {
     height: 600px;
-    background-color: rgba(110, 6, 6, 0.568);
+    background-color: rgba(99, 3, 3, 0.555);
     flex: 1;
     padding: 48px 38px;
 }
@@ -34,15 +34,55 @@ main {
     margin: 0 auto;
     padding: 40px;
     border-radius: 25px;
+    margin-bottom: 40px;
 }
 
 #titulo-sobre-mim {
     font-size: 28px;
     margin-bottom: 16px;
-    border-bottom: 2px solid rgba(0, 0, 0, 0.938);
+    border-bottom: 2px solid rgb(119, 6, 6);
     margin-bottom: 25px;
 }
 
 .texto-sobre-mim {
     font-size: 18px;
+} 
+
+
+#meus-hobbies {
+    background-color: rgba(218, 218, 199, 0.76);
+    width: 80%;
+    margin-bottom: 16px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 25px;
+    margin-bottom: 40px;
+}
+
+#titulo-meus-hobbies {
+    font-size: 28px;
+    margin-bottom: 16px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 16px;
+}
+
+li {
+    background-color: rgb(105, 3, 3);
+    padding: 8px;
+    border-left: 4px solid rgb(83, 1, 1);
+    border-radius: 12px;
+    font-size: 16px;
+    min-width: 250px;
+    color: aliceblue;
+}
+
+li:hover {
+    background-color: rgba(117, 33, 30, 0.966);
+    transform: translate(5px);
+    transition: all 0.3 ease;
 }
