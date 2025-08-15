@@ -127,3 +127,15 @@ li:hover {
     color: aliceblue;
     transform: translateY(-2px);
 }
+
+footer {
+    background-color: rgb(107, 3, 3);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    width: 100%;
+}
+
+footer p {
+    font-size: 1rem;
+}
